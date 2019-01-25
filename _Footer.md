@@ -1,0 +1,1 @@
+Written, edited and maintained by Liam Arbuckle, Chairman, ACORD Corporation
