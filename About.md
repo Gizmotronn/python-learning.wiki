@@ -12,3 +12,5 @@ Full list of learning equipment and tutorials:
 Full list of software used:
 * Codeanywhere
 * Idle
+* Trinket.io
+* Google Docs - note taking
