@@ -16,6 +16,7 @@
 * [Grok - Python Tutorials](www.groklearning.colm)
 * [Google Docs - Note Taking](http://docs.google.com)
 * [IDLE & Python](http://python.org)
+* [Pycharm](https://www.jetbrains.com/pycharm/)
 
 ## Hardware
 * Lenovo Yoga 910 (2016), Intel i5 7th gen, 8 gigs ram
