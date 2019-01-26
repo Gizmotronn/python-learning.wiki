@@ -3,6 +3,9 @@
 * [Tumblr](http://limodroid.tumblr.com)
 * [ACORD Portal](http://allianceofdroids.org.au/aod)
 
+## Google Doc
+* [Python](https://docs.google.com/document/d/1wDaumseYyv4f3en-fxQkr-cucE6bqq0as1Cc0y0AZjk/edit?usp=sharing)
+
 ## My Social Media
 * [Facebook](http://facebook.com/droidology)
 * [Twitter](http://twitter.com/Droidology_AoD)
