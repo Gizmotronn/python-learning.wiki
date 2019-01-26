@@ -1,7 +1,7 @@
 Welcome to the python-learning wiki!
 
 # Tutorial List
-* https://github.com/IrisDroidology/python-learning/wiki/Techbeamers-Tutorial
+* [Tech Beamers](https://github.com/IrisDroidology/python-learning/wiki/Techbeamers-Tutorial)
 
 # Basic Information
-* https://github.com/IrisDroidology/python-learning/wiki/About
+* [About](https://github.com/IrisDroidology/python-learning/wiki/About)
