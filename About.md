@@ -14,3 +14,4 @@ Full list of software used:
 * Idle
 * Trinket.io
 * Google Docs - note taking
+* Dcoder.tech - code editor
