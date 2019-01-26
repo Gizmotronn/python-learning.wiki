@@ -17,6 +17,7 @@
 * [Google Docs - Note Taking](http://docs.google.com)
 * [IDLE & Python](http://python.org)
 * [Pycharm](https://www.jetbrains.com/pycharm/)
+* [Techbeamers Tutorial](https://www.techbeamers.com/python-tutorial-step-by-step/)
 
 ## Hardware
 * Lenovo Yoga 910 (2016), Intel i5 7th gen, 8 gigs ram
@@ -29,3 +30,9 @@
 * HTML (coming soon)
 * CSS (coming soon)
 * Raspberry Pi (coming soon)
+
+## ACORD Corporation Network
+* [DroidOS](http://droidos.allianceofdroids.org.au)
+* [Public blog](http://blog.allianceofdroids.org.au)
+* [Droid Academy](http://droidacademy.allianceofdroids.org.au)
+* [Medium Blog](http://medium.com/alliance-of-droids)
