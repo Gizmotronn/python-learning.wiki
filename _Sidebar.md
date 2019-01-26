@@ -7,3 +7,21 @@
 * [Facebook](http://facebook.com/droidology)
 * [Twitter](http://twitter.com/Droidology_AoD)
 * [Reddit](http://reddit.com/u/LimoDroid)
+
+## Current Tools
+* [Dcoder - Code Editor](www.dcoder.tech)
+* [Grok - Python Tutorials](www.groklearning.colm)
+* [Google Docs - Note Taking](http://docs.google.com)
+* [IDLE & Python](http://python.org)
+
+## Hardware
+* Lenovo Yoga 910 (2016), Intel i5 7th gen, 8 gigs ram
+* Samsung Galaxy S8 (2017) - on the go coding
+* Custom gaming PC (2018) - Intel i7 7th gen, 16 gigs ram, Nvidea 1060
+
+## My other repositories
+* [Github page](http://github.com/irisdroidology)
+* Javascript (coming soon)
+* HTML (coming soon)
+* CSS (coming soon)
+* Raspberry Pi (coming soon)
