@@ -18,6 +18,7 @@
 * [IDLE & Python](http://python.org)
 * [Pycharm](https://www.jetbrains.com/pycharm/)
 * [Techbeamers Tutorial](https://www.techbeamers.com/python-tutorial-step-by-step/)
+* [Sololearn](http://sololearn.com)
 
 ## Hardware
 * Lenovo Yoga 910 (2016), Intel i5 7th gen, 8 gigs ram
