@@ -1,5 +1,5 @@
 ## My webpages
-* [Personal Site](http://liam.allianceofdroids.org.au)
+* [Personal Site](http://acord.tech/otr)
 * [Tumblr](http://limodroid.tumblr.com)
 * [ACORD Portal](http://allianceofdroids.org.au/aod)
 
@@ -28,12 +28,10 @@
 ## My other repositories
 * [Github page](http://github.com/irisdroidology)
 * Javascript (coming soon)
-* HTML (coming soon)
+* [HTML](http://github.com/acord-robotics/html-waffle)
 * CSS (coming soon)
 * Raspberry Pi (coming soon)
 
 ## ACORD Corporation Network
 * [DroidOS](http://droidos.allianceofdroids.org.au)
-* [Public blog](http://blog.allianceofdroids.org.au)
-* [Droid Academy](http://droidacademy.allianceofdroids.org.au)
-* [Medium Blog](http://medium.com/alliance-of-droids)
+* [Public blog](http://acord.tech/news)
